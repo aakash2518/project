@@ -2,6 +2,22 @@ export const categories = ['All', 'React', 'Full Stack', 'UI/UX']
 
 export const projects = [
   {
+    id: 6,
+    title: 'Pariksha Yantra',
+    tag: 'AI Evaluation',
+    category: 'Full Stack',
+    year: '2025',
+    meta: 'OCR • NLP • LLMs',
+    rating: 9.6,
+    matchRate: 98,
+    image: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=900&fit=crop',
+    backdrop: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600&h=900&fit=crop',
+    gradient: 'linear-gradient(135deg, #6366f1 0%, #4f46e5 100%)',
+    description: 'An AI-powered platform for automated evaluation of handwritten subjective answer sheets using OCR, NLP, and LLMs. It generates marks, feedback, and performance reports automatically, reducing manual assessment effort.',
+    demoUrl: 'https://pariksha-v4kg-git-main-aakashs-projects-147c889a.vercel.app/',
+    githubUrl: 'https://github.com/aakash2518/pariksha'
+  },
+  {
     id: 1,
     title: 'SIDEHustle',
     tag: 'Hyperlocal Market',
